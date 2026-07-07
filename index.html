@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПотолкиТоплайн — Производство натяжных потолков</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --text: #1d2433;
+      --muted: #5a657a;
+      --primary: #2a6ef1;
+      --card: #ffffff;
+      --border: #e3e8f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 70px 0 55px;
+    }
+
+    .hero-wrap {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.7rem, 2.5vw, 2.6rem);
+      line-height: 1.2;
+    }
+
+    .hero p {
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 12px 20px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 6px 16px rgba(26, 34, 56, 0.07);
+    }
+
+    .hero-card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    section {
+      padding: 30px 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .contacts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .contacts .card p {
+      margin: 6px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding: 20px 0;
+      margin-top: 35px;
+      background: #fff;
+    }
+
+    @media (max-width: 860px) {
+      .hero-wrap,
+      .grid,
+      .contacts {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">ПотолкиТоплайн</div>
+      <nav>
+        <a href="#about">О компании</a>
+        <a href="#services">Услуги</a>
+        <a href="#steps">Как работаем</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div>
+          <h1>Производство и установка натяжных потолков под ключ</h1>
+          <p>
+            Изготавливаем потолки на собственном производстве, выполняем монтаж в квартирах,
+            домах и коммерческих помещениях. Работаем точно в срок и с гарантией качества.
+          </p>
+          <a class="cta" href="#contacts">Оставить заявку</a>
+        </div>
+        <div class="hero-card">
+          <h3>Почему выбирают нас</h3>
+          <ul>
+            <li>Собственное производство полотен</li>
+            <li>Сертифицированные материалы</li>
+            <li>Бесплатный замер и расчет стоимости</li>
+            <li>Гарантия до 10 лет</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>О компании</h2>
+        <p>
+          Мы специализируемся на производстве натяжных потолков более 8 лет.
+          Контролируем каждый этап: от раскроя полотна до финального монтажа.
+          Это позволяет держать стабильное качество и комфортные цены.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Наши услуги</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Матовые потолки</h3>
+            <p>Классический вариант для любых интерьеров с мягким рассеиванием света.</p>
+          </article>
+          <article class="card">
+            <h3>Глянцевые потолки</h3>
+            <p>Эффект зеркальной поверхности, визуально расширяющий пространство.</p>
+          </article>
+          <article class="card">
+            <h3>Световые линии</h3>
+            <p>Современные решения с встроенной подсветкой и функциональным светом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="steps">
+      <div class="container">
+        <h2>Как мы работаем</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>1. Заявка</h3>
+            <p>Вы оставляете заявку на сайте или по телефону.</p>
+          </article>
+          <article class="card">
+            <h3>2. Замер</h3>
+            <p>Специалист приезжает на объект и выполняет точные замеры.</p>
+          </article>
+          <article class="card">
+            <h3>3. Монтаж</h3>
+            <p>Производим и устанавливаем потолок в удобный для вас день.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="contacts">
+          <article class="card">
+            <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+            <p><strong>Email:</strong> info@potolkitopline.ru</p>
+            <p><strong>Адрес:</strong> г. Москва, ул. Производственная, 15</p>
+          </article>
+          <article class="card">
+            <p><strong>Режим работы:</strong></p>
+            <p>Пн–Пт: 09:00–19:00</p>
+            <p>Сб: 10:00–16:00</p>
+            <p>Вс: выходной</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 ПотолкиТоплайн. Производство натяжных потолков.
+  </footer>
+</body>
+</html>
